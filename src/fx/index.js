@@ -49,6 +49,7 @@ import * as water_waterfall from "./water/waterfall.js";
 import * as water_wave_crash from "./water/wave-crash.js";
 import * as water_whirlpool from "./water/whirlpool.js";
 import * as ice_blizzard_vortex from "./ice/blizzard-vortex.js";
+import * as ice_blizzard_vortex_topdown from "./ice/blizzard-vortex-topdown.js";
 import * as ice_freeze from "./ice/freeze.js";
 import * as ice_frost_breath from "./ice/frost-breath.js";
 import * as ice_frost_nova from "./ice/frost-nova.js";
@@ -210,6 +211,7 @@ import * as ui_exclamation from "./ui/exclamation.js";
 import * as ui_health_bar_hit from "./ui/health-bar-hit.js";
 import * as ui_heart_lost from "./ui/heart-lost.js";
 import * as ui_level_up from "./ui/level-up.js";
+import * as ui_match3_clear from "./ui/match3-clear.js";
 import * as ui_quest_complete from "./ui/quest-complete.js";
 import * as pickups_chest_open from "./pickups/chest-open.js";
 import * as pickups_coin_spin from "./pickups/coin-spin.js";
@@ -244,6 +246,7 @@ import * as critters_jellyfish from "./critters/jellyfish.js";
 import * as critters_slime from "./critters/slime.js";
 import * as critters_snake from "./critters/snake.js";
 import * as critters_wisp from "./critters/wisp.js";
+import * as custom_respawn_point from "./custom/respawn-point.js";
 
 export { categories } from "./categories.js";
 
@@ -297,6 +300,7 @@ export const effects = {
   "water/wave-crash": water_wave_crash,
   "water/whirlpool": water_whirlpool,
   "ice/blizzard-vortex": ice_blizzard_vortex,
+  "ice/blizzard-vortex-topdown": ice_blizzard_vortex_topdown,
   "ice/freeze": ice_freeze,
   "ice/frost-breath": ice_frost_breath,
   "ice/frost-nova": ice_frost_nova,
@@ -458,6 +462,7 @@ export const effects = {
   "ui/health-bar-hit": ui_health_bar_hit,
   "ui/heart-lost": ui_heart_lost,
   "ui/level-up": ui_level_up,
+  "ui/match3-clear": ui_match3_clear,
   "ui/quest-complete": ui_quest_complete,
   "pickups/chest-open": pickups_chest_open,
   "pickups/coin-spin": pickups_coin_spin,
@@ -492,4 +497,5 @@ export const effects = {
   "critters/slime": critters_slime,
   "critters/snake": critters_snake,
   "critters/wisp": critters_wisp,
+  "custom/respawn-point": custom_respawn_point,
 };
